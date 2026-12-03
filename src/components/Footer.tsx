@@ -213,8 +213,8 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
           </div>
         </div>
 
-        {/* Prototype Sample Data Notice */}
-        <div className="mt-8 rounded-xl bg-[#F2CCC3]/35 border border-[#EBC1B6] px-4 py-2.5 text-center text-xs font-medium text-[#724319]">
+        {/* Academic Prototype Disclaimer */}
+        <div className="mt-8 rounded-xl bg-[#F2CCC3]/35 border border-[#EBC1B6] px-5 py-3.5 text-center text-xs font-medium text-[#724319] leading-relaxed">
           {t('footer.prototypeNote')}
         </div>
 

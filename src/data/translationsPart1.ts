@@ -1400,13 +1400,13 @@ export const translationsPart1: TranslationDict = {
     hi: 'एडिलेड में',
   },
   'footer.prototypeNote': {
-    en: 'Prototype: vendors, reviews and statistics are fictional sample data.',
-    it: 'Prototipo: fornitori, recensioni e statistiche sono dati di esempio fittizi.',
-    el: 'Πρωτότυπο: οι προμηθευτές, οι κριτικές και τα στατιστικά είναι φανταστικά ενδεικτικά δεδομένα.',
-    zh: '原型演示说明：本站所有供应商、评价与统计数字均为虚构示例数据。',
-    vi: 'Nguyên mẫu: nhà cung cấp, đánh giá và số liệu thống kê đều là dữ liệu mẫu giả định.',
-    tl: 'Prototype: ang mga vendor, review at istatistika ay kathang-isip na sample data.',
-    hi: 'प्रोटोटाइप: वेंडर, समीक्षाएं और आंकड़े काल्पनिक सैंपल डेटा हैं।',
+    en: 'This website is a student-created prototype developed for an academic assessment at Flinders University. The business, products and services presented are fictional and are not available for purchase or commercial engagement. This website is intended for educational purposes only.',
+    it: 'Questo sito web è un prototipo realizzato da studenti per una valutazione accademica presso la Flinders University. L’azienda, i prodotti e i servizi presentati sono fittizi e non sono disponibili per l’acquisto o per scopi commerciali. Questo sito web è destinato esclusivamente a scopi educativi.',
+    el: 'Αυτός ο ιστότοπος είναι ένα πρωτότυπο που δημιουργήθηκε από φοιτητές για ακαδημαϊκή αξιολόγηση στο Flinders University. Η επιχείρηση, τα προϊόντα και οι υπηρεσίες που παρουσιάζονται είναι φανταστικά και δεν διατίθενται προς αγορά ή εμπορική συνεργασία. Ο ιστότοπος προορίζεται αποκλειστικά για εκπαιδευτικούς σκοπούς.',
+    zh: '本网站是由弗林德斯大学（Flinders University）学生为学术评估开发的原型。网站中展示的企业、产品和服务均为虚构，不可购买或用于商业用途。本网站仅用于教育目的。',
+    vi: 'Trang web này là một nguyên mẫu do sinh viên tạo ra cho bài đánh giá học thuật tại Đại học Flinders (Flinders University). Doanh nghiệp, sản phẩm và dịch vụ được trình bày đều là giả định và không có sẵn để mua bán hay giao dịch thương mại. Trang web này chỉ phục vụ mục đích giáo dục.',
+    tl: 'Ang website na ito ay isang prototype na ginawa ng mga estudyante para sa isang academic assessment sa Flinders University. Ang negosyo, mga produkto, at mga serbisyong ipinapakita ay kathang-isip lamang at hindi maaaring bilhin o gamitin sa komersyal na transaksyon. Ang website na ito ay para sa layuning pang-edukasyon lamang.',
+    hi: 'यह वेबसाइट Flinders University में एक शैक्षणिक मूल्यांकन के लिए छात्रों द्वारा बनाया गया प्रोटोटाइप है। यहाँ प्रस्तुत व्यवसाय, उत्पाद और सेवाएं काल्पनिक हैं और खरीद या व्यावसायिक उपयोग के लिए उपलब्ध नहीं हैं। यह वेबसाइट केवल शैक्षिक उद्देश्यों के लिए है।',
   },
 
   // Legal Modal & Toasts
